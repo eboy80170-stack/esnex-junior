@@ -1,0 +1,17 @@
+/* Global utility helpers for accessibility and print layouts */
+.sr-only-focusable:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  width: auto;
+  height: auto;
+  padding: 10px 16px;
+  clip: auto;
+  z-index: 9999;
+  background-color: #082B59;
+  color: #FFFFFF;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 10px 25px rgba(8, 43, 89, 0.25);
+}
